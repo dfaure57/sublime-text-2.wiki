@@ -23,16 +23,4 @@ I have here:
 * **DafCopyWordAboveSimpleCommand**. You are standing at a point. Use it for copying the word above
 * **DafCopyCharAboveCommand**. You are standing at a point. Use it for copying the char above. It moves right for forward copying.
 
-<code pascal>
-integer proc CopyCharAbove()
-    integer c, sv = Set(RemoveTrailingWhite, OFF)
-
-    PushPosition()                  // save position
-    c = iif(up(), CurrChar(), -1)   // Try for char on line above
-    PopPosition()                   // back to where we were
-    Set(RemoveTrailingWhite, sv)
-    return (c >= 0 and InsertText(Chr(c)))
-end CopyCharAbove
-</code>
-
 It's now June 1st, 2015. I've just started this project. I'll keep on updating it the next months.
